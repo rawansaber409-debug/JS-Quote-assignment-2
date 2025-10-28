@@ -1,0 +1,19 @@
+h1{
+    font-size: 80px;
+    font-weight: 700;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+h2{
+    font-size: 35px;
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+}
+button{
+    color: white;
+    background-color: blue;
+    transition: background-color 0.1s;
+}
+button:hover{
+    background-color: green;
+}
